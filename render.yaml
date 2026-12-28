@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: opsec-hub-proxy
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: PROXY_KEY
+        generateValue: true
+      - key: ALLOW_ORIGIN
+        value: "*"
